@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/nav_admin_approvals" android:title="Approvals" android:icon="@android:drawable/checkbox_on_background"/>
+    <item android:id="@+id/nav_admin_providers" android:title="Providers" android:icon="@android:drawable/ic_menu_sort_by_size"/>
+    <item android:id="@+id/nav_admin_reports" android:title="Reports" android:icon="@android:drawable/ic_menu_info_details"/>
+    <item android:id="@+id/nav_admin_settings" android:title="Settings" android:icon="@android:drawable/ic_menu_preferences"/>
+</menu>

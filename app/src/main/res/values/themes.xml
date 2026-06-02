@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.CareHomeMarketplaceApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowBackground">@color/light_bg</item>
+
+        <item name="colorPrimary">@color/primary_teal</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+        <item name="colorSurface">@android:color/white</item>
+        <item name="colorOnSurface">@color/text_dark</item>
+
+        <item name="android:statusBarColor">@color/light_bg</item>
+        <item name="android:windowLightStatusBar">true</item>
+
+        <item name="android:navigationBarColor">@android:color/white</item>
+    </style>
+</resources>

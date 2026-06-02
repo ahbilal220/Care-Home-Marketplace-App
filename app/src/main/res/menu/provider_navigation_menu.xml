@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/nav_provider_dash" android:title="Dashboard" android:icon="@android:drawable/ic_menu_today"/>
+    <item android:id="@+id/nav_provider_avail" android:title="Availability" android:icon="@android:drawable/ic_menu_manage"/>
+    <item android:id="@+id/nav_provider_enq" android:title="Enquiries" android:icon="@android:drawable/ic_dialog_email"/>
+    <item android:id="@+id/nav_provider_prof" android:title="Profile" android:icon="@android:drawable/ic_menu_myplaces"/>
+</menu>

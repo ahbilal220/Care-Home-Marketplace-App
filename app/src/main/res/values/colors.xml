@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary_teal">#0F766E</color>
+    <color name="dark_blue">#1E293B</color>
+    <color name="light_bg">#F8FAFC</color>
+    <color name="text_dark">#0F172A</color>
+    <color name="text_muted">#64748B</color>
+    <color name="white">#FFFFFF</color>
+    <color name="transparent">#00000000</color>
+
+    <color name="bg_pending">#FEF3C7</color>
+    <color name="text_pending">#D97706</color>
+    <color name="bg_approved">#DCFCE7</color>
+    <color name="text_approved">#16A34A</color>
+    <color name="bg_rejected">#FEE2E2</color>
+    <color name="text_rejected">#DC2626</color>
+</resources>
